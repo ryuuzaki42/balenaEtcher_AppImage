@@ -36,9 +36,11 @@ jobs:
         Categories=Utility' > balenaEtcher.desktop
         chmod +x balenaEtcher.desktop
 
+        #"$HERE"/balenaEtcher-linux-x64/balena-etcher $@' > AppRun
+
         echo '#!/bin/bash
         HERE="$(dirname "$(readlink -f "${0}")")"
-        "$HERE"/balenaEtcher-linux-x64/balena-etcher $@' > AppRun
+        "$HERE"/Etcher-linux-x64/etcher $@' > AppRun
         chmod +x AppRun
 
         #wget -q https://github.com/balena-io/etcher/releases/download/v$version/balenaEtcher-linux-x64-$version.zip
