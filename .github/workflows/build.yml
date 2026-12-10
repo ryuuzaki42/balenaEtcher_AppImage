@@ -41,7 +41,8 @@ jobs:
         "$HERE"/balenaEtcher-linux-x64/balena-etcher $@' > AppRun
         chmod +x AppRun
 
-        wget https://github.com/balena-io/etcher/releases/download/v$version/balenaEtcher-linux-x64-$version.zip
+        #wget -q https://github.com/balena-io/etcher/releases/download/v$version/balenaEtcher-linux-x64-$version.zip
+        wget -q https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-linux-x64-2.1.12.zip -O balenaEtcher-linux-x64-$version.zip
         unzip balenaEtcher-linux-x64-$version.zip
         rm balenaEtcher-linux-x64-$version.zip
 
